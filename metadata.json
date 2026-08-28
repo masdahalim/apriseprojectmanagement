@@ -1,0 +1,6 @@
+{
+  "name": "Project Management Aprise",
+  "description": "Sistem Project Management APRISE untuk memantau, mengelola proyek & tugas, menindaklanjuti isu, dan melaporkan operasional secara terpadu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
